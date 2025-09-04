@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="centro">
+        <p class="visor" id="visor"></p>
+        <table>
+        <tr>
+            <td><input class="botaoON" type="button" value="ON" onclick="limpar()"></td>
+            <td><input class="botao" type="button" value="<" onclick="voltar()"></td>
+            <td><input class="botao" type="button" value="%" onclick="adicionar('%')"></td>
+            <td><input class="botao" type="button" value="÷" onclick="adicionar('/')"></td>
+        </tr>
+        <tr>
+            <td><input class="botao" type="button" value="7" onclick="adicionar('7')"></td>
+            <td><input class="botao" type="button" value="8" onclick="adicionar('8')"></td>
+            <td><input class="botao" type="button" value="9" onclick="adicionar('9')"></td>
+            <td><input class="botao" type="button" value="X" onclick="adicionar('*')"></td>
+        </tr>
+        <tr>
+             <td><input class="botao" type="button" value="4" onclick="adicionar('4')"></td>
+             <td><input class="botao" type="button" value="5" onclick="adicionar('5')"></td>
+             <td><input class="botao" type="button" value="6" onclick="adicionar('6')"></td>
+             <td><input class="botao" type="button" value="-" onclick="adicionar('-')"></td>
+        </tr>        
+        <tr>
+            <td><input class="botao" type="button" value="1" onclick="adicionar('1')"></td>
+            <td><input class="botao" type="button" value="2" onclick="adicionar('2')"></td>
+            <td><input class="botao" type="button" value="3" onclick="adicionar('3')"></td>
+            <td rowspan="2"><input class="botao botaoMaior" type="button" value="+" onclick="adicionar('+')"></td>
+        </tr>      
+        <tr>
+            <td><input class="botao" type="button" value="0" onclick="adicionar('0')"></td>
+            <td><input class="botao" type="button" value="." onclick="adicionar('.')"></td>
+            <td><input class="botao" type="button" value="=" onclick="calcular()"></td>
+        </tr>      
+        </table>
+
+
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
